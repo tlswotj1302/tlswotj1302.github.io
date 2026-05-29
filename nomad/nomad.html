@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Momentum Clone</title>
+
+<link rel="stylesheet"
+href="nomad.css">
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <div class="top-section">
+
+        <h1 id="clock">
+            00:00:00
+        </h1>
+
+        <form id="login-form">
+
+            <input
+            id="login-input"
+            type="text"
+            placeholder="이름 입력"
+            required>
+
+            <button type="submit">
+                LOGIN
+            </button>
+
+        </form>
+
+        <h2 id="greeting"></h2>
+
+        <button id="logout-btn">
+            LOGOUT
+        </button>
+
+    </div>
+
+
+    <div class="todo-box">
+
+        <form id="todo-form">
+
+            <input
+            id="todo-input"
+            type="text"
+            placeholder="할 일을 입력"
+            required>
+
+            <button type="submit">
+                ADD TODO
+            </button>
+
+        </form>
+
+        <ul id="todo-list"></ul>
+
+        <div id="weather"></div>
+
+    </div>
+
+</div>
+
+<script src="nomad.js"></script>
+
+</body>
+
+</html>
